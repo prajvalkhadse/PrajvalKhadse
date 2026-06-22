@@ -32,8 +32,8 @@ I'm a frontend developer with an MCA background, currently learning backend deve
 
 ## 📫 Reach me
 
-- **Email:** your@email.com
-- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+- **Email:** prajvalkhadse2017.com
+- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/prajvalkhadse)
 
 ---
 
