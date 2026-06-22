@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Prajval 👋
 
-<!--
-**prajvalkhadse/PrajvalKhadse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a frontend developer with an MCA background, currently learning backend development to grow into a full-stack engineer.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+**Frontend**
+- HTML, CSS, JavaScript
+- Responsive design & UI basics
+
+**Learning**
+- Backend development (Node.js / APIs)
+- Database fundamentals
+
+---
+
+## 🌱 Currently
+
+- Building small projects to sharpen my frontend skills
+- Exploring backend concepts — REST APIs, databases, server-side logic
+- Open to entry-level frontend / full-stack opportunities
+
+---
+
+## 📂 Projects
+
+> Coming soon — working on a few things to share here.
+
+---
+
+## 📫 Reach me
+
+- **Email:** your@email.com
+- **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+
+---
+
+*Always building, always learning.*
